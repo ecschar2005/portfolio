@@ -18,25 +18,19 @@
   </head>
 
   <body>
-    <!-- MENU -->
-    <div class="menuBar">
-      <div class="menuIcon">
-        <a href="index.html">menu</a>
-      </div>
+    <a class="skipLink" href="#main">skip to content</a>
+    <nav class="menuBar" aria-label="Main navigation">
+      <a href="index.html" aria-label="menu (home)">menu</a>
+      <a href="projects.html" aria-current="page">projects</a>
+      <a href="videography.html">video</a>
+      <a href="resume.html">resume</a>
+      <a href="contact.html">contact</a>
+    </nav>
 
-      <nav class="hiddenMenu">
-        <a href="projects.html">projects</a>
-        <a href="videography.html">video</a>
-        <a href="resume.html">resume</a>
-        <a href="contact.html">contact</a>
-      </nav>
-    </div>
-
-    <!-- PROJECTS PAGE -->
-    <div class="projectsContainer">
+    <main class="projectsContainer" id="main" tabindex="-1">
       <!-- LEFT INTRO -->
       <div class="projectsIntro">
-        <p class="projectsTitle">projects + hobbies</p>
+        <h1 class="projectsTitle">projects + hobbies</h1>
 
         <p class="projectsText">
           a collection of creative work outside of videography and web design —
@@ -47,36 +41,36 @@
 
       <!-- GALLERY -->
       <div class="projectsGallery">
-        <div class="projectCard">
-          <img src="bag.jpg" alt="crochet project" />
-          <p>crochet bag</p>
-        </div>
+        <figure class="projectCard">
+          <img src="bag.jpg" alt="Crochet bag" loading="lazy" />
+          <figcaption>crochet bag</figcaption>
+        </figure>
 
-        <div class="projectCard">
-          <img src="swimsuit.jpg" alt="photoshop graphic" />
-          <p>crochet swim set</p>
-        </div>
+        <figure class="projectCard">
+          <img src="swimsuit.jpg" alt="Crocheted swim set" loading="lazy" />
+          <figcaption>crochet swim set</figcaption>
+        </figure>
 
-        <div class="projectCard">
-          <img src="bolero.jpg" alt="crochet project" />
-          <p>crochet shrug</p>
-        </div>
+        <figure class="projectCard">
+          <img src="bolero.jpg" alt="Crocheted shrug" loading="lazy" />
+          <figcaption>crochet shrug</figcaption>
+        </figure>
 
-        <div class="projectCard">
-          <img src="meshbag.jpg" alt="photography project" />
-          <p>crochet beach bag</p>
-        </div>
+        <figure class="projectCard">
+          <img src="meshbag.jpg" alt="Crocheted mesh beach bag" loading="lazy" />
+          <figcaption>crochet beach bag</figcaption>
+        </figure>
 
-        <div class="projectCard">
-          <img src="reading.jpg" alt="digital design project" />
-          <p>i love to read and write about books! in 2025 i read 72</p>
-        </div>
+        <figure class="projectCard">
+          <img src="reading.jpg" alt="Reading project" loading="lazy" />
+          <figcaption>i love to read and write about books! in 2025 i read 72</figcaption>
+        </figure>
 
-        <div class="projectCard">
-          <img src="instagram.jpg" alt="art project" />
-          <p>instagram management for my sorority</p>
-        </div>
+        <figure class="projectCard">
+          <img src="instagram.jpg" alt="Sorority Instagram work" loading="lazy" />
+          <figcaption>instagram management for my sorority</figcaption>
+        </figure>
       </div>
-    </div>
+    </main>
   </body>
 </html>

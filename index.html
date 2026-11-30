@@ -1,5 +1,5 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -8,24 +8,24 @@
       rel="stylesheet"
     />
     <meta charset="UTF-8" />
-    <title>SCHAR PORTFOLIO</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Etta Schar</title>
     <link href="portstyle.css" rel="stylesheet" />
   </head>
 
   <body>
-    <div class="menuBar">
-      <div class="menuIcon"><a href="index.html">menu</a></div>
-      <nav class="hiddenMenu">
-        <a href="projects.html">projects</a>
-        <a href="videography.html">video</a>
-        <a href="resume.html">resume</a>
-        <a href="contact.html">contact</a>
-      </nav>
-    </div>
+    <a class="skipLink" href="#main">skip to content</a>
+    <nav class="menuBar" aria-label="Main navigation">
+      <a href="index.html" aria-label="menu (home)" aria-current="page">menu</a>
+      <a href="projects.html">projects</a>
+      <a href="videography.html">video</a>
+      <a href="resume.html">resume</a>
+      <a href="contact.html">contact</a>
+    </nav>
 
-    <div class="mainContainer">
+    <main class="mainContainer" id="main" tabindex="-1">
       <div class="left">
-        <p>hi! i'm etta schar</p>
+        <h1 class="introTitle">hi! i'm etta schar</h1>
         <div class="adjectives">
           <p>i am an avid</p>
           <p>reader</p>
@@ -35,7 +35,7 @@
         </div>
         <div class="based">
           <p>
-            currently based in nyc, studying art,<br />
+            currently based in nyc, studying art,
             web design, and more.
           </p>
         </div>
@@ -43,12 +43,12 @@
       </div>
 
       <div class="middle">
-        <img src="sunset.jpg" alt="image of beach sunset" />
+        <img src="sunset.jpg" alt="Sunset over the beach" />
       </div>
 
       <div class="right">
         <a href="mailto:ecschar2005@gmail.com">ecschar2005@gmail.com</a>
       </div>
-    </div>
+    </main>
   </body>
 </html>

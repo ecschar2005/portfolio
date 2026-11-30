@@ -1,5 +1,5 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -7,93 +7,95 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,600;1,600&display=swap"
       rel="stylesheet"
     />
-    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>SCHAR PORTFOLIO</title>
+    <meta charset="UTF-8" />
+    <title>Videography | Etta Schar</title>
     <link href="portstyle.css" rel="stylesheet" />
   </head>
 
   <body>
-    <div class="menuBar">
-      <div class="menuIcon"><a href="index.html">menu</a></div>
-      <nav class="hiddenMenu">
-        <a href="projects.html">projects</a>
-        <a href="videography.html">video</a>
-        <a href="resume.html">resume</a>
-        <a href="contact.html">contact</a>
-      </nav>
-    </div>
+    <a class="skipLink" href="#main">skip to content</a>
+    <nav class="menuBar" aria-label="Main navigation">
+      <a href="index.html" aria-label="menu (home)">menu</a>
+      <a href="projects.html">projects</a>
+      <a href="videography.html" aria-current="page">video</a>
+      <a href="resume.html">resume</a>
+      <a href="contact.html">contact</a>
+    </nav>
 
-    <div class="videoContainer">
+    <main class="videoContainer" id="main" tabindex="-1">
       <div class="videoLeft">
-        <p>videography content</p>
+        <h1 class="introTitle">videography content</h1>
         <p>a collection of shorts, reels, and long-form videos</p>
       </div>
       <div class="videoMiddle">
-        <video class="videoControl">
-          <source src="borntobe.mov" type="video/mp4" />
-          Your browser does not support the video type.
+        <video controls playsinline preload="metadata" aria-label="Born to Be" width="1080" height="1920">
+          <source src="videos/borntobe.mp4" type="video/mp4" />
+          <a href="videos/borntobe.mp4">open the video file</a>
         </video>
-        <video class="videoControl">
-          <source src="kiss.mov" type="video/mp4" />
-          Your browser does not support the video type.
+        <video controls playsinline preload="none" aria-label="Kiss" width="1080" height="1920">
+          <source src="videos/kiss.mp4" type="video/mp4" />
+          <a href="videos/kiss.mp4">open the video file</a>
         </video>
-        <video class="videoControl">
-          <source src="film.mov" type="video/mp4" />
-          Your browser does not support the video type.
+        <video controls playsinline preload="none" aria-label="Film" width="1080" height="1920">
+          <source src="videos/film.mp4" type="video/mp4" />
+          <a href="videos/film.mp4">open the video file</a>
         </video>
-        <video class="videoControl">
-          <source src="missionstatement.mov" type="video/mp4" />
-          Your browser does not support the video type.
+        <video controls playsinline preload="none" aria-label="Mission Statement" width="1920" height="1080">
+          <source src="videos/missionstatement.mp4" type="video/mp4" />
+          <a href="videos/missionstatement.mp4">open the video file</a>
         </video>
       </div>
       <div class="videoRight">
-        <video class="videoControl">
-          <source src="kkg.mov" type="video/mp4" />
-          Your browser does not support the video type.
+        <video controls playsinline preload="metadata" aria-label="KKG" width="1080" height="1920">
+          <source src="videos/kkg.mp4" type="video/mp4" />
+          <a href="videos/kkg.mp4">open the video file</a>
         </video>
-        <video class="videoControl">
-          <source src="ribs.mov" type="video/mp4" />
-          Your browser does not support the video type.
+        <video controls playsinline preload="none" aria-label="Ribs" width="1080" height="1920">
+          <source src="videos/ribs.mp4" type="video/mp4" />
+          <a href="videos/ribs.mp4">open the video file</a>
         </video>
-        <video class="videoControl">
-          <source src="nnms.mov" type="video/mp4" />
-          Your browser does not support the video type.
+        <video controls playsinline preload="none" aria-label="NNMS" width="1920" height="1080">
+          <source src="videos/nnms.mp4" type="video/mp4" />
+          <a href="videos/nnms.mp4">open the video file</a>
         </video>
-        <video class="videoControl">
-          <source src="gallery.mov" type="video/mp4" />
-          Your browser does not support the video type.
+        <video controls playsinline preload="none" aria-label="Gallery" width="1080" height="1920">
+          <source src="videos/gallery.mp4" type="video/mp4" />
+          <a href="videos/gallery.mp4">open the video file</a>
         </video>
       </div>
       <div class="largeRight">
-        <video class="videoControl">
-          <source src="walkthru.mov" type="video/mp4" />
-          Your browser does not support the video type.
+        <video controls playsinline preload="metadata" aria-label="Walkthrough" width="1080" height="1920">
+          <source src="videos/walkthru.mp4" type="video/mp4" />
+          <a href="videos/walkthru.mp4">open the video file</a>
         </video>
-        <video class="videoControl">
-          <source src="thither.mov" type="video/mp4" />
-          Your browser does not support the video type.
+        <video controls playsinline preload="none" aria-label="Thither" width="1080" height="1920">
+          <source src="videos/thither.mp4" type="video/mp4" />
+          <a href="videos/thither.mp4">open the video file</a>
         </video>
-        <video class="videoControl">
-          <source src="tina.mov" type="video/mp4" />
-          Your browser does not support the video type.
+        <video controls playsinline preload="none" aria-label="Tina" width="1080" height="1920">
+          <source src="videos/tina.mp4" type="video/mp4" />
+          <a href="videos/tina.mp4">open the video file</a>
         </video>
-        <video class="videoControl">
-          <source src="snow.mov" type="video/mp4" />
-          Your browser does not support the video type.
+        <video controls playsinline preload="none" aria-label="Snow" width="1920" height="1080">
+          <source src="videos/snow.mp4" type="video/mp4" />
+          <a href="videos/snow.mp4">open the video file</a>
         </video>
       </div>
-    </div>
+    </main>
     <script>
-      const videos = document.getElementsByClassName("videoControl");
+      if ("IntersectionObserver" in window) {
+        const previews = new IntersectionObserver((entries) => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              entry.target.preload = "metadata";
+              previews.unobserve(entry.target);
+            }
+          }
+        }, { rootMargin: "150px" });
 
-      for (let i = 0; i < videos.length; i++) {
-        videos[i].addEventListener("mouseenter", () => {
-          videos[i].setAttribute("controls", "");
-        });
-
-        videos[i].addEventListener("mouseleave", () => {
-          videos[i].removeAttribute("controls");
+        document.querySelectorAll('video[preload="none"]').forEach((video) => {
+          previews.observe(video);
         });
       }
     </script>

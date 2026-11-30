@@ -3,7 +3,6 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
@@ -18,24 +17,18 @@
   </head>
 
   <body>
-    <!-- MENU -->
-    <div class="menuBar">
-      <div class="menuIcon">
-        <a href="index.html">menu</a>
-      </div>
+    <a class="skipLink" href="#main">skip to content</a>
+    <nav class="menuBar" aria-label="Main navigation">
+      <a href="index.html" aria-label="menu (home)">menu</a>
+      <a href="projects.html">projects</a>
+      <a href="videography.html">video</a>
+      <a href="resume.html">resume</a>
+      <a href="contact.html" aria-current="page">contact</a>
+    </nav>
 
-      <nav class="hiddenMenu">
-        <a href="projects.html">projects</a>
-        <a href="videography.html">video</a>
-        <a href="resume.html">resume</a>
-        <a href="contact.html">contact</a>
-      </nav>
-    </div>
-
-    <!-- CONTACT SECTION -->
-    <div class="contactContainer">
+    <main class="contactContainer" id="main" tabindex="-1">
       <div class="contactLeft">
-        <p class="contactTitle">contact me</p>
+        <h1 class="contactTitle">contact me</h1>
 
         <p>
           i'd love to connect about creative projects, design work, videography,
@@ -45,13 +38,15 @@
         <div class="contactLinks">
           <a href="mailto:ecschar2005@gmail.com"> ecschar2005@gmail.com </a>
 
-          <a href="www.linkedin.com/in/etta-schar-699140211" target="_blank"> linkedin </a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener"> instagram </a>
+
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener"> linkedin </a>
         </div>
       </div>
 
       <div class="contactRight">
         <img src="leopard.jpg" alt="leopard walking" />
       </div>
-    </div>
+    </main>
   </body>
 </html>
