@@ -37,40 +37,67 @@
           including crochet pieces, critical reading, and social media
           management.
         </p>
+        <p class="projectsText">Hover over or select a photo to read more about the work.</p>
       </div>
 
       <!-- GALLERY -->
       <div class="projectsGallery">
         <figure class="projectCard">
-          <img src="bag.jpg" alt="Crochet bag" loading="lazy" />
+          <button class="projectPhoto" type="button" aria-label="crochet bag" aria-describedby="bag-description" aria-pressed="false">
+            <img src="bag.jpg" alt="Crochet bag" loading="lazy" />
+            <span class="projectDescription" id="bag-description">A handmade bag made with crochet stitches, from the body to the handle.</span>
+          </button>
           <figcaption>crochet bag</figcaption>
         </figure>
 
         <figure class="projectCard">
-          <img src="swimsuit.jpg" alt="Crocheted swim set" loading="lazy" />
+          <button class="projectPhoto" type="button" aria-label="crochet swim set" aria-describedby="swimsuit-description" aria-pressed="false">
+            <img src="swimsuit.jpg" alt="Crocheted swim set" loading="lazy" />
+            <span class="projectDescription" id="swimsuit-description">A matching crochet top and bottom made as a two-piece swim set.</span>
+          </button>
           <figcaption>crochet swim set</figcaption>
         </figure>
 
         <figure class="projectCard">
-          <img src="bolero.jpg" alt="Crocheted shrug" loading="lazy" />
+          <button class="projectPhoto" type="button" aria-label="crochet shrug" aria-describedby="bolero-description" aria-pressed="false">
+            <img src="bolero.jpg" alt="Crocheted shrug" loading="lazy" />
+            <span class="projectDescription" id="bolero-description">A cropped crochet layer with long sleeves and an open front.</span>
+          </button>
           <figcaption>crochet shrug</figcaption>
         </figure>
 
         <figure class="projectCard">
-          <img src="meshbag.jpg" alt="Crocheted mesh beach bag" loading="lazy" />
+          <button class="projectPhoto" type="button" aria-label="crochet beach bag" aria-describedby="meshbag-description" aria-pressed="false">
+            <img src="meshbag.jpg" alt="Crocheted mesh beach bag" loading="lazy" />
+            <span class="projectDescription" id="meshbag-description">An open-mesh crochet tote for carrying beach essentials.</span>
+          </button>
           <figcaption>crochet beach bag</figcaption>
         </figure>
 
         <figure class="projectCard">
-          <img src="reading.jpg" alt="Reading project" loading="lazy" />
-          <figcaption>i love to read and write about books! in 2025 i read 72</figcaption>
+          <button class="projectPhoto" type="button" aria-label="reading + writing" aria-describedby="reading-description" aria-pressed="false">
+            <img src="reading.jpg" alt="Reading project" loading="lazy" />
+            <span class="projectDescription" id="reading-description">I love to read and write about books. In 2025, I read 72.</span>
+          </button>
+          <figcaption>reading + writing</figcaption>
         </figure>
 
         <figure class="projectCard">
-          <img src="instagram.jpg" alt="Sorority Instagram work" loading="lazy" />
-          <figcaption>instagram management for my sorority</figcaption>
+          <button class="projectPhoto" type="button" aria-label="instagram management" aria-describedby="instagram-description" aria-pressed="false">
+            <img src="instagram.jpg" alt="Sorority Instagram work" loading="lazy" />
+            <span class="projectDescription" id="instagram-description">I managed my sorority’s Instagram account.</span>
+          </button>
+          <figcaption>instagram management</figcaption>
         </figure>
       </div>
     </main>
+    <script>
+      document.querySelectorAll(".projectPhoto").forEach((photo) => {
+        photo.addEventListener("click", () => {
+          const isPressed = photo.getAttribute("aria-pressed") === "true";
+          photo.setAttribute("aria-pressed", String(!isPressed));
+        });
+      });
+    </script>
   </body>
 </html>
